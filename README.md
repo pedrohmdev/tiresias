@@ -2,7 +2,7 @@
 
 > Uma referência de aluguel residencial para a Grande Vitória, em segundos.
 
-[![verificação](https://github.com/pedromendonca2/tiresias/actions/workflows/ci.yml/badge.svg)](https://github.com/pedromendonca2/tiresias/actions/workflows/ci.yml)
+[![verificação](https://github.com/pedrohmdev/tiresias/actions/workflows/ci.yml/badge.svg)](https://github.com/pedrohmdev/tiresias/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
 ![escopo](https://img.shields.io/badge/escopo-Grande%20Vitória-6C4BF4)
 
@@ -18,7 +18,7 @@ fora do escopo e funciona inteiramente em ambiente local.
 ## Experimente
 
 ```bash
-git clone https://github.com/pedromendonca2/tiresias.git
+git clone https://github.com/pedrohmdev/tiresias.git
 cd tiresias
 
 python3 -m venv .venv
